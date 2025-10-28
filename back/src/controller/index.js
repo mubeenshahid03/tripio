@@ -1,0 +1,9 @@
+// Auth Controller
+exports.AuthController = require("./Auth/AuthController");
+exports.GroupsController = require("./Groups/groupsController")
+exports.UserController = require("./User/userController")
+exports.PostController = require("./Post/postController")
+exports.CommentsController = require("./comments/CommentsController")
+exports.ChatsController = require("./Chats/ChatsController")
+exports.NotificationController = require("./Notifications/notificationsController")
+exports.PersonalChatsController = require("./Chats/PersonalChatController")

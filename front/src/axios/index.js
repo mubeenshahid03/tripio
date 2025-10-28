@@ -1,0 +1,12 @@
+export { default as AuthAPI } from "./auth";
+export { default as GroupsAPI } from "./admin/groups";
+export { default as FeedbackAPI } from "./Groups/feedback";
+export { default as LikeAPI } from "./Groups/like";
+export { default as ShareAPI } from "./Groups/share";
+export { default as FavoriteAPI } from "./Groups/favorite";
+export { default as PostsAPI } from "./Post/Posts";
+export { default as UserAPI } from "./user/user";
+export { default as CommentAPI } from "./comment/comment";
+export { default as NotificationAPI } from "./notifications/notification";
+export { default as ChatAPI } from "./chats/chat";
+export { default as PersonalChatAPI } from "./chats/personalChat";
